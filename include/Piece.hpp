@@ -9,13 +9,13 @@ public:
     enum Colour {WHITE, BLACK};
 
     Piece(Colour colour) : colour(colour) {}
-    virtual ~Piece() = default;
+    virtual ~Piece();
 
     Colour getColour() {
         return colour;
     }
 
-    virtual std::vector<std::pair<int, int>> getLegalMoves(int x, int y);
+    virtual std::vector<std::pair<int, int>> getLegalMoves(int x, int y) = 0;
 
 protected:
     Colour colour;
