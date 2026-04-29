@@ -1,8 +1,12 @@
-#include <Bishop.hpp>
+#include "Bishop.hpp"
 #include <vector>
 #include <utility>
 
 Bishop::Bishop(Colour colour) : Piece(colour) {}
+
+char Bishop::display() {
+    return 'B';
+}
 
 std::vector<std::pair<int, int>> Bishop::getLegalMoves(int x, int y) {
     std::vector<std::pair<int, int>> moves;

@@ -9,9 +9,23 @@
 
 int main () {
     Board board;
-    Rook* blackRook = new Rook(Piece::BLACK);
-    Bishop* blackBishop = new Bishop(Piece::BLACK);
-    board.setPiece(4, 4, blackRook);
+
+    Piece* pp = board.getPiece(0, 0);
+    if (!pp) std::cout << "cos nie pyklo\n";
+
+    for (int i = 0; i < 8; i++) {
+        for (int j = 0; j < 8; j++) {
+            Piece* p = board.getPiece(i, j);
+            
+            if (p) {
+                std::cout << p->display() << " ";
+            }
+            else {
+                std::cout << " ";
+            }
+        }
+        std::cout << '\n';
+    }
 
     Piece* p = board.getPiece(4, 4);
 

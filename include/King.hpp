@@ -7,8 +7,9 @@
 
 class King : public Piece {
 public:
-    King(Colour coulour);
+    King(Colour colour);
     
+    char display() override;
     std::vector<std::pair<int, int>> getLegalMoves(int x, int y) override;
 };
 

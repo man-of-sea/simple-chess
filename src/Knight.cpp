@@ -1,8 +1,12 @@
-#include <Knight.hpp>
+#include "Knight.hpp"
 #include <vector>
 #include <utility>
 
 Knight::Knight(Colour colour) : Piece(colour) {}
+
+char Knight::display() {
+    return 'N';
+}
 
 std::vector<std::pair<int, int>> Knight::getLegalMoves(int x, int y) {
     std::vector<std::pair<int, int>> moves;

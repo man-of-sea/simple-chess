@@ -1,8 +1,12 @@
-#include <Pawn.hpp>
+#include "Pawn.hpp"
 #include <vector>
 #include <utility>
 
 Pawn::Pawn(Colour colour) : Piece(colour) {}
+
+char Pawn::display() {
+    return 'P';
+}
 
 std::vector<std::pair<int, int>> Pawn::getLegalMoves(int x, int y) {
     std::vector<std::pair<int, int>> moves;
