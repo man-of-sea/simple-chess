@@ -1,8 +1,12 @@
-#include <King.hpp>
+#include "King.hpp"
 #include <vector>
 #include <utility>
 
 King::King(Colour colour) : Piece(colour) {}
+
+char King::display() {
+    return 'K';
+}
 
 std::vector<std::pair<int, int>> King::getLegalMoves(int x, int y) {
     std::vector<std::pair<int, int>> moves;

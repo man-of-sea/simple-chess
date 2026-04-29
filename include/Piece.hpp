@@ -15,6 +15,7 @@ public:
         return colour;
     }
 
+    virtual char display() = 0;
     virtual std::vector<std::pair<int, int>> getLegalMoves(int x, int y) = 0;
 
 protected:

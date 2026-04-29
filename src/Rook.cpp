@@ -1,8 +1,12 @@
-#include <Rook.hpp>
+#include "Rook.hpp"
 #include <vector>
 #include <utility>
 
 Rook::Rook(Colour colour) : Piece(colour) {}
+
+char Rook::display() {
+    return 'R';
+}
 
 std::vector<std::pair<int, int>> Rook::getLegalMoves(int x, int y) {
     std::vector<std::pair<int, int>> moves;

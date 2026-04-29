@@ -7,8 +7,9 @@
 
 class Bishop : public Piece {
 public:
-    Bishop(Colour coulour);
+    Bishop(Colour colour);
     
+    char display() override;
     std::vector<std::pair<int, int>> getLegalMoves(int x, int y) override;
 };
 

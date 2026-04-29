@@ -1,8 +1,12 @@
-#include <Queen.hpp>
+#include "Queen.hpp"
 #include <vector>
 #include <utility>
 
 Queen::Queen(Colour colour) : Piece(colour) {}
+
+char Queen::display() {
+    return 'Q';
+}
 
 std::vector<std::pair<int, int>> Queen::getLegalMoves(int x, int y) {
     std::vector<std::pair<int, int>> moves;

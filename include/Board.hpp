@@ -1,7 +1,7 @@
 #ifndef BOARD_HPP
 #define BOARD_HPP
 
-#include <Piece.hpp>
+#include "Piece.hpp"
 
 class Board {
 public:

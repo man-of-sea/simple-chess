@@ -3,12 +3,13 @@
 
 #include <vector>
 #include <utility>
-#include <Piece.hpp>
+#include "Piece.hpp"
 
 class Rook : public Piece {
 public:
-    Rook(Colour coulour);
+    Rook(Colour colour);
     
+    char display() override;
     std::vector<std::pair<int, int>> getLegalMoves(int x, int y) override;
 };
 
